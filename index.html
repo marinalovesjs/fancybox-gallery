@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <title>Галерея изображений с fancyBox</title>
+
+  <!-- Стили нашей страницы -->
+  <link rel="stylesheet" href="style.css">
+
+  <!-- jQuery (опционально, но оставляем для серии проектов) -->
+  <script src="https://code.jquery.com/jquery-3.6.0.min.js"></script>
+
+  <!-- Fancybox -->
+  <link
+    rel="stylesheet"
+    href="https://cdn.jsdelivr.net/npm/@fancyapps/ui/dist/fancybox.css"
+  />
+  <script src="https://cdn.jsdelivr.net/npm/@fancyapps/ui/dist/fancybox.umd.js"></script>
+</head>
+<body>
+  <header class="header">
+    <h1>Галерея с fancyBox ✨</h1>
+    <p>Кликни по любому изображению — оно откроется красиво и с анимацией 💫</p>
+  </header>
+
+  <main class="content">
+    <div class="gallery">
+      <a data-fancybox="gallery" data-caption="Тёплый вечер в городе"
+        href="https://images.pexels.com/photos/374870/pexels-photo-374870.jpeg">
+        <img src="https://images.pexels.com/photos/374870/pexels-photo-374870.jpeg?auto=compress&w=400" alt="Тёплый вечер в городе">
+      </a>
+
+      <a data-fancybox="gallery" data-caption="Горы и облака"
+        href="https://images.pexels.com/photos/417173/pexels-photo-417173.jpeg">
+        <img src="https://images.pexels.com/photos/417173/pexels-photo-417173.jpeg?auto=compress&w=400" alt="Горы и облака">
+      </a>
+
+      <a data-fancybox="gallery" data-caption="Мост в огнях"
+        href="https://images.pexels.com/photos/220769/pexels-photo-220769.jpeg">
+        <img src="https://images.pexels.com/photos/220769/pexels-photo-220769.jpeg?auto=compress&w=400" alt="Мост в огнях">
+      </a>
+
+      <a data-fancybox="gallery" data-caption="Ночной город"
+        href="https://images.pexels.com/photos/316093/pexels-photo-316093.jpeg">
+        <img src="https://images.pexels.com/photos/316093/pexels-photo-316093.jpeg?auto=compress&w=400" alt="Ночной город">
+      </a>
+    </div>
+  </main>
+
+  <footer class="footer">
+    <p>Галерея сделана Мариной с помощью fancyBox 💕</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
